@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Цифравой продукт</title>
+    
+</head>
+<body>
+    <header>
+         <h1>ВирусМырза</h1>
+        <p>Кәсіби сантехника қызметтері</p>
+        <nav>
+            <a href="#works" onclick="openAbout3()">Жұмыстар</a>
+            <a href="#services" onclick="openAbout2()">Қызметтер</a>
+            <a href="#" id="contactLink">Байланыс</a>
+        </nav>
+        <button id="loginBtn" class="login-btn">Кіру</button>
+    </header>
+    <section id="works">
+         <div class="work-card">
+            <img src="https://picsum.photos/420/260?plumbing1" alt="Жұмыс үлгісі">
+            <div class="work-text">
+                <h3>Сантехника орнату</h3>
+                <p>
+                    Біз пәтерлер мен кеңселерде кәсіби сантехникалық
+                    жұмыстарды жылдам және сапалы орындаймыз.
+                </p>
+            </div>
+        </section>
+    <section id="services">
+        <h2>Қызметке өтінім</h2>
+        <input id="serviceInput" placeholder="Қандай қызмет керек?">
+        <button id="addService">Өтінім қосу</button>
+        <ul id="serviceList"></ul>
+    </section>
+    <section id="works">
+        <h2>Біздің жұмыстар</h2>
+        <div class="slider">
+            <button id="prev">◀</button>
+            <img id="image" src="https://picsum.photos/420/260?plumbing1">
+            <button id="next">▶</button>
+        </div>
+    </section>
+
+    <section style="text-align:center">
+        <button onclick="openAbout()">Компания туралы</button>
+    </section>
+    <div class="modal" id="modal">
+        <div class="modal-content">
+            <h3>ВирусМырза</h3>
+            <p>Біз 24/7 сантехника қызметін көрсетеміз</p>
+            <button id="closeModal">Жабу</button>
+        </div>
+    </div>
+<div class="modal" id="loginModal">
+  <div class="modal-content">
+        <h3>Кіру</h3>
+
+        <form id="contactForm">
+            <input type="email" id="email" placeholder="Email">
+            <div class="error" id="emailError"></div>
+
+            <input type="password" id="password" placeholder="Құпиясөз">
+            <div class="error" id="passError"></div>
+
+            <button type="submit">Кіру</button>
+        </form>
+
+        <button id="closeLogin">Жабу</button>
+    </div>
+</div>
+<footer id="contactFooter" style="display:none; margin-top:40px; text-align:center; background: #0a6ebd;">
+  <hr>
+  <h3>Байланыс</h3>
+  <p>📞 Телефон: +7 8000 000 00 00</p>
+  <p>📧 Email: info@company.kz</p>
+  <p>📍 Алматы қ., Абая 10</p>
+</footer>
+<link rel="stylesheet"  href="style.css">
+<script type="text/javascript" src = "./script.js"></script>
+</body>
+</html>

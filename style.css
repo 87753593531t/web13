@@ -1,0 +1,355 @@
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #eef2f3;
+  
+}
+
+header {
+  background: #0a6ebd;
+  padding: 20px;
+  text-align: center;
+  color: white;
+  position: relative;
+}
+
+
+nav a {
+  color: white;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+section {
+  background: white;
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 30px;
+  border-radius: 10px;
+}
+
+.slider {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.slider img {
+  width: 820px;
+  border-radius: 8px;
+}
+
+button {
+  padding: 10px 18px;
+  border: none;
+  background: #0a6ebd;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #084f8c;
+}
+
+li {
+  background: #f0f0f0;
+  padding: 10px;
+  margin-bottom: 8px;
+  display: flex;
+  justify-content: space-between;
+  border-radius: 5px;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 10px;
+}
+
+.error {
+  color: red;
+  font-size: 14px;
+}
+
+.modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-content {
+  background: white;
+  padding: 40px 50px;
+  border-radius: 12px;
+  width: 320px;
+  text-align: center;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.3);
+  font-size: 16px;
+}
+
+.modal-content input {
+  width: 100%;  
+  padding: 12px 10px; 
+  margin-bottom: 15px; 
+  font-size: 16px; 
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.modal-content button {
+  width: 48%; 
+  margin: 5px 1%;
+  font-size: 16px;
+  padding: 12px 0;
+  border-radius: 8px;
+}
+
+#closeLogin {
+  background: #d9534f;
+}
+
+#closeLogin:hover {
+  background: #c9302c;
+}
+
+#contactForm button[type="submit"] {
+  background: #0a6ebd;
+}
+
+#contactForm button[type="submit"]:hover {
+  background: #084f8c;
+}
+.login-btn {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: #ffffff;
+  color: #0a6ebd;
+  font-weight: bold;
+  padding: 8px 14px;
+  z-index: 1000;
+}
+
+.login-btn:hover {
+  background: #e6e6e6;
+}
+
+.works {
+  background: #f3f6f7;
+  padding: 30px;
+}
+
+.work-card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 20px;
+  max-width: 700px;
+  margin: auto;
+  position: relative;
+}
+
+.work-card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.work-text {
+  margin-top: 15px;
+}
+
+.work-text p {
+  margin: 0;
+  color: #555;
+  line-height: 1.5;
+}
+
+.conten{
+  display: flex;
+  /* background-color:aqua; */
+  height: 700px;
+  /* border: 5px solid yellow; */
+  flex-direction: row;
+  /* flex-direction: column; */
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  /* align-items: flex-end; */
+  gap: 10px;
+}
+
+.conten > *{
+  height: 300px;
+  flex-basis: 500px;
+  font-family: 'Sono', sans-serif;
+
+}
+
+.standart{
+  width: 260px;
+  background: #e20909;
+  padding: 25px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.standart h3{
+  margin-bottom: 10px;
+  font-size: 20px;
+}
+
+.price {
+  font-size: 32px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.price span {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.standart ul {
+  list-style: none;
+  padding: 0;
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.standart li {
+  margin: 8px 0;
+  padding-left: 30%;
+  background-size: 18px;
+  font-size: 15px;
+ 
+}
+
+.standart .no {
+    background-size: 18px;
+}
+
+.standart .no1{
+  background-size: 18px;
+  font-size: 15px;
+}
+
+
+@media (max-width: 768px) {
+
+  header {
+    padding: 15px;
+  }
+
+  nav {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  nav a {
+    margin: 5px 0;
+    font-size: 16px;
+  }
+
+  section {
+    margin: 15px;
+    padding: 20px;
+  }
+
+  .slider {
+    flex-direction: column;
+  }
+
+  .slider img {
+    width: 100%;
+  }
+
+  .conten {
+    flex-direction: column;
+    height: auto;
+  }
+
+  .conten > * {
+    flex-basis: auto;
+    width: 100%;
+  }
+
+  .standart {
+    width: 100%;
+  }
+
+  .modal-content {
+    width: 90%;
+    padding: 25px;
+  }
+  button {
+    width: 100%;
+  }
+
+  .back-btn {
+    margin-top: 30px;
+  }
+  .back-btn {
+    width: 100%;
+    margin-top: 20px;
+  }
+
+  .login-btn {
+    position: static;      /* 🔥 маңызды */
+    margin: 15px auto;     /* ортаға түседі */
+    display: block;
+    width: 90%;
+    text-align: center;
+  }
+
+  #serviceList li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding: 8px;
+  }
+
+  #serviceList li span {
+    flex: 1;
+    word-break: break-word;
+  }
+
+  #serviceList li button {
+    background: transparent;
+    border: none;
+    color: red;
+    font-size: 16px;
+    cursor: pointer;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1024px){
+  section {
+    margin: 20px;
+    padding: 25px;
+  }
+
+  .slider img {
+    width: 100%;
+  }
+
+  .conten {
+    gap: 20px;
+    height: auto;
+  }
+
+  .conten > * {
+    flex-basis: 45%;
+  }
+
+  .standart {
+    width: 100%;
+  }
+}
